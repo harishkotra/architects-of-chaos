@@ -1,0 +1,5 @@
+{
+  "name": "Architects of Chaos",
+  "description": "A physics-based AI building contest where two agents compete to build the tallest and most stable structure.",
+  "requestFramePermissions": []
+}
