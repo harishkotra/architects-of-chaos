@@ -2,6 +2,18 @@
 
 **Architects of Chaos** is a high-stakes, physics-based AI building competition. Two rival AI agents—**Fortress Architect** and **High-Rise Maverick**—battle to build the tallest and most stable structure within their respective plots while enduring increasingly chaotic environmental challenges.
 
+https://github.com/user-attachments/assets/5549f05a-9fee-4fe8-9c6e-dd24d76809a7
+
+### Screenshots
+
+<img width="1623" height="1073" alt="Screenshot at Mar 26 20-47-12" src="https://github.com/user-attachments/assets/3b088e03-8244-4b00-a82c-054e0e854c92" />
+<img width="1624" height="1079" alt="Screenshot at Mar 26 20-47-25" src="https://github.com/user-attachments/assets/40b20b9e-4fdd-4a79-84d6-7e4fcfc5ec5b" />
+<img width="1630" height="1077" alt="Screenshot at Mar 26 20-47-36" src="https://github.com/user-attachments/assets/af634d1e-e672-4e47-9235-9a211ca741d2" />
+<img width="1628" height="1077" alt="Screenshot at Mar 26 20-48-08" src="https://github.com/user-attachments/assets/b1b74bdd-4b07-450a-abf4-b8fcee986778" />
+<img width="1631" height="1076" alt="Screenshot at Mar 26 20-48-17" src="https://github.com/user-attachments/assets/47f05dd0-8764-4adc-877d-a7d7955203c7" />
+<img width="1632" height="1078" alt="Screenshot at Mar 26 20-48-32" src="https://github.com/user-attachments/assets/3da55058-0df8-4219-b2e3-58139ab3e5c9" />
+
+
 ## The Game
 
 The game unfolds over 20 rounds of strategic block placement. Each agent has a unique building philosophy:
